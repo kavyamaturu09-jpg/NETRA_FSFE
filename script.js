@@ -3,7 +3,6 @@
 // FLEET MANAGEMENT
 // ==========================================
 
-
 // 1. ROVER DATA
 
 const rovers = [
